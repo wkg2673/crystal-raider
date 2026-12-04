@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 =====================================================================
-  CRYSTAL RAIDER  -  (c) 2003 Pixelworks Interactive
+  CRYSTAL RAIDER
   First-person action game, built to look like it shipped in 2003.
 
   WASD move | MOUSE look | LEFT CLICK fire | R reload | SPACE jump | SHIFT run
@@ -66,7 +66,7 @@ SETTINGS = [
     {"key": "crosshair", "label": "Crosshair", "kind": "toggle"},
 ]
 
-W, H = 640, 480         # internal render resolution (upscaled to the window)
+W, H = 640, 480         # internal render res (upscaled to the window)
 HAZE = (0.62, 0.70, 0.80)
 
 
