@@ -3,9 +3,9 @@
 
 Crystal Raider is a simple game made in python using PyGame and OpenGL, designed to look like it came out of the 2000s.
 
-### Go to the Releases tab to download the [latest release][rls], OR:
+### Go to the Releases tab to download the [latest release][rls], OR
 
-<br>
+### Run it locally using python:
 
 `crystal_raider.py` is the game itself, playable on its own, using python,
 
