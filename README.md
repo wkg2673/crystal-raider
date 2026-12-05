@@ -1,6 +1,8 @@
 [rls]: https://github.com/wkg2673/crystal-raider/releases/latest
 # Crystal Raider
 
+<img width="1271" height="982" alt="Screenshot 2026-12-05 230821" src="https://github.com/user-attachments/assets/648e3bb8-f8c3-46f8-8e3e-271c41731bba" />
+
 Crystal Raider is a simple game made in python using PyGame and OpenGL, designed to look like it came out of the 2000s.
 
 ### Go to the Releases tab to download the [latest release][rls], OR
